@@ -1,5 +1,5 @@
 ### 🎉 **Hello! I'm Ken Arellano!** 🎉  
-An **IT Specialist** currently working as a **Fullstack Web Developer* 🖥️ and lifelong learner, proudly representing the **University of Southeastern Philippines**! 🎓  
+An **IT Specialist** currently working as a *Fullstack Web Developer* 🖥️ and lifelong learner, proudly representing the **University of Southeastern Philippines**! 🎓  
 
 Currently a **Jr. Front-end Developer**  💼  
 I’m always open to learning new programming languages and adding more tools to my tech toolbox! 🔧💻  
